@@ -1221,8 +1221,9 @@ int main()
 		{
 			cout<<"版权所有 马诚晟\n";
 			cout<<"本游戏仅供娱乐，禁止用于商业牟利用途\n";
-			cout<<"版本号: 1.2\n";
+			cout<<"版本号: 1.3\n";
 			cout<<"Gitee仓库链接: https://gitee.com/machengsheng/mcs_cpp-game\n";
+			cout<<"反馈邮箱: mcsgameconnect@163.com\n";
 			cout<<"如果你认为这个游戏好玩，请给我点个Star，Thanks!!!!!\n";
 			cout<<"启动游戏代表你已同意上述条款\n";	
 		}
