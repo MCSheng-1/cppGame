@@ -1,9 +1,13 @@
 #include<bits/stdc++.h>
 #include<windows.h> 
+#include<conio.h> 
+
 using namespace std;
 typedef long long ll;
 typedef string str;
 typedef char ch;
+
+const string version = "1.4";
 
 void re()
 {
@@ -189,20 +193,20 @@ namespace SaoLei
 		{
 			re();
 			cout<<"---欢迎来到扫雷---\n";
-			cout<<"输入0返回主大厅\n";
-			cout<<"输入1开始简单模式\n";
-			cout<<"输入2开始普通模式\n";
-			cout<<"输入3开始困难模式\n";
-			cout<<"输入4开关作弊\n";
-			cout<<"输入5自定义难度\n";
-			int czs;
-			cin>>czs;
-			if(czs == 0) return;
-			else if(czs == 1) game(8,8,8);
-			else if(czs == 2) game(20,20,40);
-			else if(czs == 3) game(65,65,300);
-			else if(czs == 4) gui = !gui;
-			else if(czs == 5)
+			cout<<"按0返回主大厅\n";
+			cout<<"按1开始简单模式\n";
+			cout<<"按2开始普通模式\n";
+			cout<<"按3开始困难模式\n";
+			cout<<"按4开关作弊\n";
+			cout<<"按5自定义难度\n";
+			int czs = _getch();
+			if(czs == 0 || czs == 224) _getch();
+			else if(czs == '0') return;
+			else if(czs == '1') game(8,8,8);
+			else if(czs == '2') game(20,20,40);
+			else if(czs == '3') game(65,65,300);
+			else if(czs == '4') gui = !gui;
+			else if(czs == '5')
 			{
 				cout<<"\n\n输入行、列、雷数量\n";
 				cout<<"2<=行<=500,2<=列<=500,1<=雷<行*列\n";
@@ -506,10 +510,9 @@ namespace ChineseChess
 	{
 		g = 1;
 		csh();
-		cout<<"你要读档吗\n是的话请输入1\n";
-		int rea;
-		cin>>rea;
-		if(rea == 1)
+		cout<<"你要读档吗\n是的话请按1\n";
+		int rea = _getch();
+		if(rea == '1')
 		{
 			cout<<"粘贴存档:\n";
 			cout<<"特别提醒：粘贴合法存档，享受美好游戏。下次导出会继承本次存档\n";
@@ -927,7 +930,9 @@ namespace DouDiZhu
 			if(wid == pid)
 			{
 				cout<<"选择叫多少分，0不叫\n";
-				cin>>call;
+				int czs = 0;
+				while(czs < '0' || czs > '9') czs = _getch();
+				call = czs - '0';
 			}
 			else
 			{
@@ -1093,8 +1098,10 @@ namespace DouDiZhu
 		init();
 		srand(unsigned(time(0)));
 		random_shuffle(gived.begin(), gived.end());
-		cout<<"您要几号玩家？输入1~3，将按大小顺序轮流出牌，号小的用户先叫地主。\n";
-		cin>>pid;
+		cout<<"您要几号玩家？按1~3，将按大小顺序轮流出牌，号小的用户先叫地主。\n";
+		int czs = 0;
+		while(czs < '1' || czs > '3') czs = _getch();
+		pid = czs - '0';
 		givec(f[1]);
 		givec(f[2]);
 		givec(f[3]);
@@ -1194,43 +1201,40 @@ int main()
 		system("cls");
 		system("color 0F");
 		cout<<"———欢迎来到游戏大厅———\n";
-		cout<<"输入数字以操作: \n";
+		cout<<"按下数字键即可操作\n";
 		cout<<"1. 玩扫雷\n";
 		cout<<"2. 玩斗地主\n";
 		cout<<"3. 玩中国象棋\n";
 		cout<<"4. 关于\n";
 		cout<<"——————————————\n";
-		int czs;
-		cin>>czs;
-		if(czs == 1) 
+		int czs = _getch();                
+		if(czs == 0 || czs == 224) _getch();
+		else if(czs == '1')
 		{
 			LunchShow("扫雷");
 			SaoLei::run();
 		}
-		else if(czs == 2)
+		else if(czs == '2')
 		{
 			LunchShow("斗地主");
 			DouDiZhu::run();
 		}
-		else if(czs == 3)
+		else if(czs == '3')
 		{
 			LunchShow("中国象棋");
 			ChineseChess::run();
 		}
-		else if(czs == 4)
+		else if(czs == '4')
 		{
 			cout<<"版权所有 马诚晟\n";
 			cout<<"本游戏仅供娱乐，禁止用于商业牟利用途\n";
-			cout<<"版本号: 1.3\n";
+			cout<<"版本号: "<<version<<"\n";
 			cout<<"Gitee仓库链接: https://gitee.com/machengsheng/mcs_cpp-game\n";
 			cout<<"反馈邮箱: mcsgameconnect@163.com\n";
 			cout<<"如果你认为这个游戏好玩，请给我点个Star，Thanks!!!!!\n";
 			cout<<"启动游戏代表你已同意上述条款\n";	
 		}
-		else
-		{
-			cout<<"请输入正确数字\n";
-		}
+		else cout<<"请输入正确数字\n";
 		cout<<'\n';
 		system("Pause");
 	}
