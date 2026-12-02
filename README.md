@@ -32,11 +32,11 @@ OIer 自制 C++ 小游戏集，Win32API，欢迎大家指出不足。
 
 点击  **更多信息**  ->  **仍要运行** 
 
- **安全性说明：此程序是完全安全的，仍要运行没有风险。如果您不信任，可以审计![Game.cpp](https://gitee.com/machengsheng/mcs_cpp-game/blob/master/Game.cpp)** 
+ **安全性说明：此程序是完全安全的，仍要运行没有风险。如果您不信任，可以审计[Game.cpp](https://gitee.com/machengsheng/mcs_cpp-game/blob/master/Game.cpp)** 
 
 #### 使用说明
 
-输入数字选择游戏，游戏内输入操作。暂时没有 GUI，只有控制台。
+输入数字选择游戏，游戏内输入操作。暂时没有 GUI。
 
 #### 已知问题
 
