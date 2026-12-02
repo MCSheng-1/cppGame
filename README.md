@@ -28,9 +28,13 @@ OIer 自制 C++ 小游戏集，Win32API，欢迎大家指出不足。
 
 如果遇到
 
-![输入图片说明](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91.png)
+![第一步](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91.png)
 
-点击  **更多信息**  ->  **仍要运行** 
+点击  **更多信息** 
+
+![第二步](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%20%E7%AC%AC%E4%BA%8C%E6%AD%A5.png)
+
+点击 **仍要运行** 即可
 
  **安全性说明：此程序是完全安全的，仍要运行没有风险。如果您不信任，可以审计[Game.cpp](https://gitee.com/machengsheng/mcs_cpp-game/blob/master/Game.cpp)** 
 
