@@ -59,5 +59,5 @@ OIer 自制 C++ 小游戏集，Win32API，欢迎大家指出不足。
 
 ### 如何反馈
 
-- 欢迎提 Issue
-- 如果有更正式的改进建议，请联系 **mcsgameconnect@163.com**
+- 欢迎提 **Issue**
+- **邮箱：** mcsgameconnect@163.com
