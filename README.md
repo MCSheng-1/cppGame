@@ -28,7 +28,7 @@ OIer 自制 C++ 小游戏集，Win32API，欢迎大家指出不足。
 
 如果遇到
 
-![示例图片](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91.png)
+![输入图片说明](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91.png)
 
 点击  **更多信息**  ->  **仍要运行** 
 
