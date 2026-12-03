@@ -1,6 +1,6 @@
 # MCS_cppGame
 
-> OIer 自制 C++ 小游戏集 · 纯 Win32 API 实现 · 单文件 Game.cpp
+> OIer 自制 C++ 小游戏集 · 纯 C++ 实现 · 单文件 Game.cpp
 
 <p>
   <img src="https://img.shields.io/badge/language-C%2B%2B-blue" alt="language">
