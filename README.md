@@ -4,7 +4,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/language-C%2B%2B-blue" alt="language">
-  <img src="https://img.shields.io/badge/platform-Win32-lightgrey" alt="platform">
+  <img src="https://img.shields.io/badge/platform-Windows-lightgrey" alt="platform">
   <img src="https://img.shields.io/badge/license-MIT-green" alt="license">
   <img src="https://img.shields.io/badge/version-1.4-orange" alt="version">
 </p>
