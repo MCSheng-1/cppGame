@@ -1,58 +1,96 @@
 # MCS_cppGame
 
-### 介绍
+> OIer 自制 C++ 小游戏集 · 纯 Win32 API 实现 · 单文件 Game.cpp
 
-OIer 自制 C++ 小游戏集，Win32API，欢迎大家指出不足。
+<p>
+  <img src="https://img.shields.io/badge/language-C%2B%2B-blue" alt="language">
+  <img src="https://img.shields.io/badge/platform-Win32-lightgrey" alt="platform">
+  <img src="https://img.shields.io/badge/license-MIT-green" alt="license">
+  <img src="https://img.shields.io/badge/version-1.4-orange" alt="version">
+</p>
 
-包含三款游戏：
+OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三方依赖。目前包含三款经典游戏：
 
-- 🃏 斗地主
-- ♟️ 中国象棋
-- 💣 扫雷
+| 游戏 | 类型 | 对战模式 | 亮点 |
+| :---: | :---: | :---: | :--- |
+| 🃏 **斗地主** | 扑克 | 人机（含简单 AI） | 单张/对子/三带/炸弹/王炸/顺子/连对/飞机 |
+| ♟️ **中国象棋** | 棋类 | 双人本地 | 存档、悔棋、将军提示、王不见王 |
+| 💣 **扫雷** | 益智 | 单人 | BFS 自动展开、插旗、问号、自定义难度、作弊模式 |
 
-### 软件架构
+---
 
-**1. 中国象棋**
+## 目录
 
-经典象棋游戏，包含完整的棋盘和棋子逻辑。
+- [下载与运行](#下载与运行)
+- [使用说明](#使用说明)
+- [从源码编译](#从源码编译)
+- [已知限制与 Roadmap](#已知限制与-roadmap)
+- [反馈与贡献](#反馈与贡献)
+- [许可证](#许可证)
 
-- 只支持双人对战（无局域网联机功能），不支持 AI 对战
-- 支持存档、悔棋、将军提示、王不见王
+---
 
-**2. 扫雷**
+## 下载与运行
 
-经典扫雷游戏，支持自定义难度。
+前往 **[Releases 页面](https://gitee.com/machengsheng/mcs_cpp-game/releases)** 下载最新版本的 Game.exe，双击即可运行，**无需安装、无需依赖**。
 
-- 支持 BFS 自动展开、插旗、标问号
-- 支持作弊模式、自定义难度
+首次运行可能被 Windows Defender SmartScreen 拦截（因为程序未做代码签名）：
 
-**3. 斗地主**
+1. 在拦截弹窗点击 **「更多信息」**
 
-经典斗地主游戏，包含简单的 AI 对战。
+![输入图片说明](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91/%E7%AC%AC%E4%B8%80%E6%AD%A5.png)
 
-- 支持单张、对子、三带一、三带二、炸弹、王炸、顺子、连对、飞机
+2. 再点击 **「仍要运行」**
 
-### 安装教程
+![输入图片说明](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91/%E7%AC%AC%E4%BA%8C%E6%AD%A5.png)
 
-直接下载 `.exe` 运行即可。
+> 🔒 **安全性说明**：程序完全安全，"仍要运行"没有风险。如不放心可审计全部源码（就在本仓库的 [Game.cpp](Game.cpp)），代码量不大。
 
-如果遇到以下情况：
+---
 
-![第一步](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91/%E7%AC%AC%E4%B8%80%E6%AD%A5.png)
+## 使用说明
 
-点击 **更多信息**
+程序启动后进入主菜单，**输入对应数字**选择游戏，进入游戏后按界面提示操作。当前为控制台交互，暂无 GUI 图形界面。
 
-![第二步](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91/%E7%AC%AC%E4%BA%8C%E6%AD%A5.png)
+### 🃏 斗地主
+- 人机对战，跟随提示输入要出的牌。
+- 支持牌型：单张、对子、三带一、三带二、顺子、连对、飞机、炸弹、王炸。
 
-点击 **仍要运行** 即可。
+### ♟️ 中国象棋
+- 双人对战，按「起始位置 -> 目标位置」的坐标格式走子。
+- 支持：存档、读档、悔棋、将军提示、王不见王判定。
 
-> **安全性说明**：此程序是完全安全的，仍要运行没有风险。如果您不信任，可以审计 [Game.cpp](https://gitee.com/machengsheng/mcs_cpp-game/blob/master/Game.cpp)。
+### 💣 扫雷
+- 选择难度后开始，按提示输入坐标进行翻开 / 插旗 / 标问号。
+- 空白区域通过 BFS 自动展开；可选作弊模式查看地雷布局。
 
-### 使用说明
+> 具体输入格式以游戏内实时提示为准。
 
-在主界面输入数字选择游戏，进入游戏后根据提示输入操作。暂时没有 GUI 界面。
+---
 
-### 如何反馈
+## 从源码编译
 
-- 欢迎提 **Issue**
-- **邮箱：** mcsgameconnect@163.com
+项目为单文件实现，不依赖任何第三方库，仅需 Win32 API：
+
+    # MinGW-w64
+    g++ Game.cpp -o Game.exe -m32 -lgdi32 -lwinmm
+
+    # 或 MSVC
+    cl Game.cpp /Fe:Game.exe
+
+> 建议用 32 位工具链编译（加 -m32）以获得更好的兼容性。
+
+---
+
+## 反馈与贡献
+
+非常欢迎指出不足、提出建议！
+
+- 🐛 **提 Issue**：[新建 Issue](https://gitee.com/machengsheng/mcs_cpp-game/issues/new)
+- 📧 **邮箱**：mcsgameconnect@163.com
+
+---
+
+## 许可证
+
+本项目基于 [MIT License](LICENSE) 开源。
