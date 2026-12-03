@@ -370,18 +370,18 @@ namespace ChineseChess
 			bool sl = (ya == yb);
 			if(zl+sl != 1) return 0;
 			if(zl) for(int i=xa+1;i<xb;i+=(xa < xb ? 1 : -1)) if(s[i][ya].name != " .") return 0;
-				else for(int i=ya+1;i<yb;i+=(ya < yb ? 1 : -1)) if(s[xa][i].name != " .") return 0;
+			else for(int i=ya+1;i<yb;i+=(ya < yb ? 1 : -1)) if(s[xa][i].name != " .") return 0;
 		}
-					else if(s[xa][ya].name == "兵")
-					{
-						if(xb > xa) return 0;
-						if(xb > 5 && ya != yb) return 0; 
-						if(xa <= 5)
-						{
-							if(abs(ya-yb) != 1) return 0;
-						}
-						if(xb > 5 && xa-xb != 1) return 0;
-					}
+		else if(s[xa][ya].name == "兵")
+		{
+			if(xb > xa) return 0;
+			if(xb > 5 && ya != yb) return 0; 
+			if(xa <= 5)
+			{
+				if(abs(ya-yb) != 1) return 0;
+			}
+			if(xb > 5 && xa-xb != 1) return 0;
+		}
 		else if(s[xa][ya].name == "炮")
 		{
 			if(xa != xb && ya != yb) return 0;  
