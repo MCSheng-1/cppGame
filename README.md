@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/version-1.4-orange" alt="version">
 </p>
 
-OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三方依赖。目前包含三款经典游戏：
+OIer 自制的 C++ 小游戏合集，纯 C++ 实现，无第三方依赖。目前包含三款经典游戏：
 
 | 游戏 | 类型 | 对战模式 | 亮点 |
 | :---: | :---: | :---: | :--- |
@@ -68,15 +68,15 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 ## 从源码编译
 
-项目为单文件实现，不依赖任何第三方库，仅需 Win32 API
+项目为单文件实现，不依赖任何第三方库
 
-1. clone 或下载仓库的 [zip](https://gitee.com/machengsheng/mcs_cpp-game/repository/archive/master.zip)
+1. clone 或下载仓库的 zip
 
 2. 找到 [Game.cpp](Game.cpp)
 
 3. 用 MinGW 编译
 
-> MinGW 可以从 [MSYS2](https://www.msys2.org/) 下载，装好后在 **MSYS2 MinGW x64** 终端中运行 `g++`
+> MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 MinGW x64** 终端中编译 [Game.cpp](Game.cpp)。
 
 ---
 
