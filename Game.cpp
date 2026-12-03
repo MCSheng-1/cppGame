@@ -43,8 +43,7 @@ namespace SaoLei
 	void game(int h,int l,int op)
 	{
 		//注意代码下标是1-based(作者不习惯0-based)
-		system("cls");
-		system("color 0F");
+		re();
 		if(gui) cout<<"您已开启作弊模式\n";
 		else cout<<"您未开启作弊模式\n";
 		vector<vector<bool> > lei(h+5,vector<bool>(l+5,0)); //每个点是否是雷
@@ -64,7 +63,7 @@ namespace SaoLei
 		while(1)
 		{
 			//break;
-			system("cls");
+			re();
 			int cnt = 0;
 			if(gui)
 			{
@@ -118,7 +117,7 @@ namespace SaoLei
 					cout<<"踩雷啦!";
 					system("color 0C");
 					system("Pause");
-					system("cls");
+					re();
 					cout<<"l是雷\n\n";
 					for(int i=1;i<=h;i++)
 					{
@@ -525,7 +524,7 @@ namespace ChineseChess
 			}
 			read(xo);
 		}
-		system("cls");
+		re();
 		while(1)
 		{
 			print(g);
@@ -591,7 +590,7 @@ namespace ChineseChess
 				s[xa][ya].group = 2;
 				for(int i=1;i<=5;i++) swap(s[i],s[11-i]); //翻转棋盘
 			}
-			system("cls");
+			re();
 		} 
 	}
 }
@@ -1198,8 +1197,7 @@ int main()
 	srand(unsigned(time(0)));
 	while(1)
 	{
-		system("cls");
-		system("color 0F");
+		re();
 		cout<<"———欢迎来到游戏大厅———\n";
 		cout<<"按下数字键即可操作\n";
 		cout<<"1. 玩扫雷\n";
