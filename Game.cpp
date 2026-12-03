@@ -600,6 +600,7 @@ namespace ChineseChess
 				s[xa][ya].name = " .";
 				s[xa][ya].group = 2;
 				for(int i=1;i<=5;i++) swap(s[i],s[11-i]); //翻转棋盘
+				g = !g;
 			}
 			re();
 		} 
