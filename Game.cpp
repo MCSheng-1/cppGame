@@ -15,6 +15,18 @@ void re()
 	system("color 0F");
 }
 
+void About()
+{
+	re();
+	cout<<"版权所有 马诚晟\n";
+	cout<<"本游戏仅供娱乐，禁止用于商业牟利用途\n";
+	cout<<"版本号: "<<version<<"\n";
+	cout<<"Gitee仓库链接: https://gitee.com/machengsheng/mcs_cpp-game\n";
+	cout<<"反馈邮箱: mcsgameconnect@163.com\n";
+	cout<<"如果你认为这个游戏好玩，请给我点个Star，Thanks!!!!!\n";
+	cout<<"启动游戏代表你已同意上述条款\n";	
+}
+
 void LunchShow(string s)
 {
 	cout<<"Waiting...\n";
@@ -42,7 +54,6 @@ namespace SaoLei
 	}
 	void game(int h,int l,int op)
 	{
-		//注意代码下标是1-based(作者不习惯0-based)
 		re();
 		if(gui) cout<<"您已开启作弊模式\n";
 		else cout<<"您未开启作弊模式\n";
@@ -1205,7 +1216,7 @@ int main()
 		cout<<"3. 玩中国象棋\n";
 		cout<<"4. 关于\n";
 		cout<<"——————————————\n";
-		int czs = _getch();                
+		int czs = _getch();     
 		if(czs == 0 || czs == 224) _getch();
 		else if(czs == '1')
 		{
@@ -1222,16 +1233,7 @@ int main()
 			LunchShow("中国象棋");
 			ChineseChess::run();
 		}
-		else if(czs == '4')
-		{
-			cout<<"版权所有 马诚晟\n";
-			cout<<"本游戏仅供娱乐，禁止用于商业牟利用途\n";
-			cout<<"版本号: "<<version<<"\n";
-			cout<<"Gitee仓库链接: https://gitee.com/machengsheng/mcs_cpp-game\n";
-			cout<<"反馈邮箱: mcsgameconnect@163.com\n";
-			cout<<"如果你认为这个游戏好玩，请给我点个Star，Thanks!!!!!\n";
-			cout<<"启动游戏代表你已同意上述条款\n";	
-		}
+		else if(czs == '4') About();
 		else cout<<"请输入正确数字\n";
 		cout<<'\n';
 		system("Pause");
