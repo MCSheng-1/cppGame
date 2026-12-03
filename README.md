@@ -70,7 +70,7 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 项目为单文件实现，不依赖任何第三方库，仅需 Win32 API
 
-1. clone 或下载仓库的 zip
+1. clone 或下载仓库的 [zip](https://gitee.com/machengsheng/mcs_cpp-game/repository/archive/master.zip)
 
 2. 找到 [Game.cpp](Game.cpp)
 
