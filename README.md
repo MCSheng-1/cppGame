@@ -80,6 +80,7 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 ```bash
 g++ -m32 -mwindows Game.cpp -o Game.exe -lgdi32 -luser32 -lwinmm
+```
 
 > MinGW 可以从 [MSYS2](https://www.msys2.org/) 下载，装好后在 **MSYS2 MinGW x64** 终端中运行 `g++`
 
