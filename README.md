@@ -44,7 +44,7 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 ![输入图片说明](images/Windows%20%E5%B7%B2%E4%BF%9D%E6%8A%A4%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91/%E7%AC%AC%E4%BA%8C%E6%AD%A5.png)
 
-> 🔒 **安全性说明**：程序完全安全，"仍要运行"没有风险。如不放心可审计全部源码（就在本仓库的 [Game.cpp](Game.cpp)），代码量不大。
+> 🔒 **安全性说明**：程序完全安全，"仍要运行"没有风险。如不放心可审计全部源码（在本仓库的 [Game.cpp](Game.cpp)），代码量不大。
 
 ---
 
@@ -70,15 +70,18 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 ## 从源码编译
 
-项目为单文件实现，不依赖任何第三方库，仅需 Win32 API：
+项目为单文件实现，不依赖任何第三方库，仅需 Win32 API
 
-    # MinGW-w64
-    g++ Game.cpp -o Game.exe -m32 -lgdi32 -lwinmm
+1. clone 或下载仓库的 zip
 
-    # 或 MSVC
-    cl Game.cpp /Fe:Game.exe
+2. 找到 [Game.cpp](Game.cpp)
 
-> 建议用 32 位工具链编译（加 -m32）以获得更好的兼容性。
+3. 用 MinGW 编译（在文件所在目录打开命令行）：
+
+```bash
+g++ -m32 -mwindows Game.cpp -o Game.exe -lgdi32 -luser32 -lwinmm
+
+> MinGW 可以从 [MSYS2](https://www.msys2.org/) 下载，装好后在 **MSYS2 MinGW x64** 终端中运行 `g++`
 
 ---
 
