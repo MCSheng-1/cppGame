@@ -76,10 +76,6 @@ OIer 自制的 C++ 小游戏合集，全部基于 Win32 API 实现，无第三�
 
 3. 用 MinGW 编译（在文件所在目录打开命令行）：
 
-```bash
-g++ Game.cpp -o Game.exe
-```
-
 > MinGW 可以从 [MSYS2](https://www.msys2.org/) 下载，装好后在 **MSYS2 MinGW x64** 终端中运行 `g++`
 
 ---
