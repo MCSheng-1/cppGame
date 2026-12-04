@@ -73,11 +73,11 @@ OIer 自制的 C++ 小游戏合集，纯 C++ 实现，无第三方依赖。目�
 
 1. clone 或下载仓库的 zip
 
-2. 找到 [Game.cpp](Game.cpp)
+2. 找到 [Game.cpp](src/Game.cpp)
 
 3. 用 MinGW 编译
 
-> MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 MinGW x64** 终端中编译 [Game.cpp](Game.cpp)。
+> MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 MinGW x64** 终端中编译 [Game.cpp](src/Game.cpp)。
 
 ---
 
