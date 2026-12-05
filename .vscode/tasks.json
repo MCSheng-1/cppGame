@@ -1,0 +1,40 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "windres (图标资源)",
+      "type": "shell",
+      "command": "C:\\msys64\\ucrt64\\bin\\windres.exe",
+      "args": ["app.rc", "-O", "coff", "-o", "app.res"],
+      "options": { "cwd": "${workspaceFolder}/src" },
+      "problemMatcher": []
+    },
+    {
+      "label": "build (Release)",
+      "type": "shell",
+      "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+      "args": [
+        "-Os", "-s", "-std=c++17",
+        "Game.cpp", "app.res",
+        "-o", "Game.exe", "-static"
+      ],
+      "options": { "cwd": "${workspaceFolder}/src" },
+      "dependsOn": ["windres (图标资源)"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "build (Debug)",
+      "type": "shell",
+      "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+      "args": [
+        "-g", "-O0", "-std=c++17",
+        "Game.cpp", "app.res",
+        "-o", "Game_debug.exe", "-static"
+      ],
+      "options": { "cwd": "${workspaceFolder}/src" },
+      "dependsOn": ["windres (图标资源)"],
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
