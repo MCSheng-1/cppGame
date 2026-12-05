@@ -90,6 +90,8 @@ g++ -Os -s -std=c++17 Game.cpp app.res -o Game.exe -static
 > MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 UCRT64** 终端（或把 `C:\msys64\ucrt64\bin` 加入 PATH）中编译。
 >
 > 不需要图标时可跳过 `windres` 与 `app.res`，直接 `g++ -Os -s -std=c++17 Game.cpp -o Game.exe`。
+>
+> 更换图标后建议先跑 `python assets/check_icon.py` 自检（尺寸、引用路径、是否需要重编，需要 Pillow）。
 
 ---
 
