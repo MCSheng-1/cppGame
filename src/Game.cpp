@@ -45,6 +45,7 @@ namespace SaoLei
 {
 	const int dx[] = {0,0,1,-1,1,1,-1,-1};
 	const int dy[] = {1,-1,0,0,-1,1,1,-1};
+	
 	bool gui = 0;//作弊
 	void back_hall();
 	void gof(int &x,int &y,int m,int step)
