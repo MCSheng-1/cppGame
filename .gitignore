@@ -30,3 +30,8 @@
 *.exe
 *.out
 *.app
+
+# 项目编译中间产物
+src/app.res
+src/Game.exe
+

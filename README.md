@@ -1,5 +1,9 @@
 # MCS_cppGame
 
+<p align="center">
+  <img src="assets/icon.png" width="128" alt="MCS_cppGame">
+</p>
+
 > OIer 自制 C++ 小游戏集 · 纯 C++ 实现 · 单文件 Game.cpp
 
 <p>
@@ -69,15 +73,23 @@ OIer 自制的 C++ 小游戏合集，纯 C++ 实现，无第三方依赖。目�
 
 ## 从源码编译
 
-项目为单文件实现，不依赖任何第三方库。
+项目为单文件实现，不依赖任何第三方库。需要支持 **C++17** 的 MinGW（GCC 8 以上）。
 
 1. clone 或下载仓库的 zip
 
 2. 找到 [Game.cpp](src/Game.cpp)
 
-3. 用 MinGW 编译
+3. 用 MinGW 编译（图标与版本信息由 [app.rc](src/app.rc) 提供）
 
-> MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 MinGW x64** 终端中编译 [Game.cpp](src/Game.cpp)。
+```bat
+cd src
+windres app.rc -O coff -o app.res
+g++ -Os -s -std=c++17 Game.cpp app.res -o Game.exe -static
+```
+
+> MinGW 可以从 [MSYS2](https://www.msys2.org/) 获取，装好后在 **MSYS2 UCRT64** 终端（或把 `C:\msys64\ucrt64\bin` 加入 PATH）中编译。
+>
+> 不需要图标时可跳过 `windres` 与 `app.res`，直接 `g++ -Os -s -std=c++17 Game.cpp -o Game.exe`。
 
 ---
 

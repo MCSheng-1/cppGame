@@ -1,0 +1,35 @@
+// MCS_cppGame 图标资源
+// 编译: windres app.rc -O coff -o app.res
+// 链接: g++ -O2 -std=c++17 Game.cpp app.res -o Game.exe
+#include <windows.h>
+
+IDI_ICON1 ICON "../assets/icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,4,0,0
+PRODUCTVERSION 1,4,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404b0"
+        BEGIN
+            VALUE "CompanyName", "MCSheng"
+            VALUE "FileDescription", "MCS_cppGame - OIer C++ mini game collection"
+            VALUE "FileVersion", "1.4.0.0"
+            VALUE "InternalName", "MCS_cppGame"
+            VALUE "OriginalFilename", "Game.exe"
+            VALUE "ProductName", "MCS_cppGame"
+            VALUE "ProductVersion", "1.4.0.0"
+            VALUE "LegalCopyright", "MIT License"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
