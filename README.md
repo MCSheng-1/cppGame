@@ -35,7 +35,7 @@ OIer 自制的 C++ 小游戏合集，纯 C++ 实现，无第三方依赖。目�
 
 ## 下载与运行
 
-前往 **[Releases 页面](https://gitee.com/machengsheng/mcs_cpp-game/releases)** 下载最新版本的 Game.exe，双击即可运行，**无需安装、无需依赖**。
+前往 **[Releases 页面](https://github.com/MCSheng-1/cppGame/releases)** 下载最新版本的 Game.exe，双击即可运行，**无需安装、无需依赖**。
 
 首次运行可能被 Windows Defender SmartScreen 拦截（因为程序未做代码签名）：
 
@@ -99,7 +99,7 @@ g++ -Os -s -std=c++17 Game.cpp app.res -o Game.exe -static
 
 非常欢迎指出不足、提出建议！
 
-- 🐛 **提 Issue**：[新建 Issue](https://gitee.com/machengsheng/mcs_cpp-game/issues/new)
+- 🐛 **提 Issue**：[新建 Issue](https://github.com/MCSheng-1/cppGame/issues/new)
 - 📧 **邮箱**：mcsgameconnect@163.com
 
 ---
