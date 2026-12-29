@@ -133,7 +133,7 @@
     .nav-links a { color: var(--text-dim); }
     .nav-links a:hover { color: var(--text); text-decoration: none; }
 
-    /* 图标按钮（主题切换 / GitHub / Gitee） */
+    /* 图标按钮（主题切换 / GitHub） */
     .icon-btn {
       display: inline-flex; align-items: center; justify-content: center;
       width: 36px; height: 36px;
@@ -397,13 +397,6 @@
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
           </svg>
         </a>
-
-        <!-- Gitee 旧仓库图标 -->
-        <a class="icon-btn" href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener" aria-label="旧仓库（Gitee）" title="旧仓库（Gitee）">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M11.984 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.016 0zm6.09 5.333c.328 0 .593.266.593.593v1.482a.594.594 0 0 1-.593.593H11.11c-.328 0-.593.266-.593.593v1.482c0 .328.265.593.593.593h3.556c.328 0 .593.266.593.593v1.482a.594.594 0 0 1-.593.593H11.11c-.328 0-.593.266-.593.593v1.482c0 .328.265.593.593.593h5.556c.328 0 .593.266.593.593v1.482a.594.594 0 0 1-.593.593H9.63a2.37 2.37 0 0 1-2.37-2.37V7.704a2.37 2.37 0 0 1 2.37-2.37h6.444z"/>
-          </svg>
-        </a>
       </div>
     </div>
   </header>
@@ -424,9 +417,6 @@
           </a>
           <a class="btn btn-ghost" href="https://github.com/MCSheng-1/cppGame" target="_blank" rel="noopener">
             查看源码
-          </a>
-          <a class="btn btn-ghost" href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener">
-            旧仓库（Gitee）
           </a>
         </div>
       </div>
@@ -502,11 +492,29 @@
             <p>前往 Releases 页面下载最新版本，Windows 平台直接运行。</p>
             <p class="note">
               首次运行可能被 SmartScreen 拦截：点击「更多信息」→「仍要运行」。程序完全安全，源码可审计。
-              旧版本与历史提交见 <a href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener">Gitee 旧仓库</a>。
             </p>
           </div>
           <a class="btn btn-primary" href="https://github.com/MCSheng-1/cppGame/releases" target="_blank" rel="noopener">
             Releases 页面 →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 旧仓库（单独一栏） -->
+    <section id="old-repo">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>旧仓库</h2>
+          <p>早期版本与历史提交保留在 Gitee，当前主仓库已迁移至 GitHub。</p>
+        </div>
+        <div class="download-box">
+          <div>
+            <h3>Gitee 旧仓库</h3>
+            <p>查看旧版源码、历史提交与早期发布记录。</p>
+          </div>
+          <a class="btn btn-primary" href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener">
+            前往旧仓库 →
           </a>
         </div>
       </div>
@@ -547,7 +555,6 @@ g++ -Os -s -std=c++17 Game.cpp app.res -o Game.exe -static</code></pre>
           <a href="https://github.com/MCSheng-1/cppGame/issues/new" target="_blank" rel="noopener">📝 新建 Issue</a>
           <a href="mailto:mcsgameconnect@163.com">✉️ mcsgameconnect@163.com</a>
           <a href="https://github.com/MCSheng-1/cppGame/blob/master/README.md" target="_blank" rel="noopener">📖 README</a>
-          <a href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener">🗂️ 旧仓库（Gitee）</a>
         </div>
       </div>
     </section>
@@ -558,7 +565,6 @@ g++ -Os -s -std=c++17 Game.cpp app.res -o Game.exe -static</code></pre>
       <p>
         cppGame · MIT License ·
         <a href="https://github.com/MCSheng-1/cppGame" target="_blank" rel="noopener">GitHub 仓库</a> ·
-        <a href="https://gitee.com/machengsheng/mcs_cpp-game" target="_blank" rel="noopener">Gitee 旧仓库</a> ·
         <a href="https://github.com/MCSheng-1/cppGame/releases" target="_blank" rel="noopener">Releases</a>
       </p>
     </div>
