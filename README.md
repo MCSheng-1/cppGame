@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/version-1.4-orange" alt="version">
 </p>
 
+<p align="center">
+  🌐 <a href="https://mcsheng-1.github.io/cppGame/"><strong>官网 · 项目主页</strong></a>
+</p>
+
 OIer 自制的 C++ 小游戏合集，纯 C++ 实现，无第三方依赖。目前包含三款经典游戏：
 
 | 游戏 | 类型 | 对战模式 | 亮点 |
